@@ -1,0 +1,501 @@
+Date,Product,Quantity,Price,City,Total
+2024-03-08,Monitor,3,308,Kragujevac,924
+2024-05-25,Keyboard,3,1629,Kragujevac,4887
+2024-12-09,USB Cable,2,1193,Kragujevac,2386
+2024-11-07,USB Cable,5,560,Subotica,2800
+2024-12-15,SSD Drive,1,1104,Nis,1104
+2024-04-28,Headphones,2,656,Novi Sad,1312
+2024-12-26,USB Cable,5,1308,Kragujevac,6540
+2024-07-22,Headphones,3,337,Belgrade,1011
+2024-02-27,USB Cable,2,380,Subotica,760
+2024-07-19,SSD Drive,5,1391,Nis,6955
+2024-04-16,Laptop,2,1013,Kragujevac,2026
+2024-08-13,Webcam,5,336,Novi Sad,1680
+2024-06-30,Monitor,5,1861,Kragujevac,9305
+2024-09-24,SSD Drive,2,1022,Belgrade,2044
+2024-07-01,Mouse,3,1302,Belgrade,3906
+2024-03-13,Mouse,3,1096,Nis,3288
+2024-12-14,Laptop,3,352,Nis,1056
+2024-01-02,Monitor,5,890,Subotica,4450
+2024-02-18,Monitor,5,1478,Subotica,7390
+2024-05-11,Webcam,1,1215,Subotica,1215
+2024-07-04,Monitor,2,1582,Nis,3164
+2024-12-04,Monitor,3,1938,Kragujevac,5814
+2024-12-21,Webcam,4,1043,Novi Sad,4172
+2024-09-26,Mouse,3,793,Belgrade,2379
+2024-07-05,Headphones,2,1222,Nis,2444
+2024-07-09,Webcam,5,227,Subotica,1135
+2024-09-01,Headphones,4,89,Nis,356
+2024-11-16,Keyboard,2,555,Belgrade,1110
+2024-02-18,Webcam,3,1321,Novi Sad,3963
+2024-06-18,Headphones,5,1308,Belgrade,6540
+2024-05-05,Laptop,4,271,Belgrade,1084
+2024-05-28,Mouse,2,1284,Nis,2568
+2024-12-25,Laptop,5,722,Belgrade,3610
+2024-11-30,Webcam,3,1030,Novi Sad,3090
+2024-01-25,USB Cable,4,1155,Nis,4620
+2024-09-25,Webcam,5,1049,Belgrade,5245
+2024-09-23,Laptop,3,1272,Subotica,3816
+2024-01-24,Keyboard,4,52,Novi Sad,208
+2024-02-28,Headphones,4,314,Novi Sad,1256
+2024-02-06,SSD Drive,1,1458,Novi Sad,1458
+2024-04-19,SSD Drive,3,1598,Nis,4794
+2024-12-07,USB Cable,3,855,Novi Sad,2565
+2024-05-26,Keyboard,3,151,Belgrade,453
+2024-04-04,Laptop,3,1224,Novi Sad,3672
+2024-09-29,Headphones,1,1977,Nis,1977
+2024-03-16,SSD Drive,1,747,Nis,747
+2024-02-28,Webcam,3,247,Novi Sad,741
+2024-09-01,Monitor,2,377,Belgrade,754
+2024-03-13,Laptop,1,1889,Belgrade,1889
+2024-08-22,Monitor,4,949,Nis,3796
+2024-04-11,Keyboard,4,1671,Novi Sad,6684
+2024-03-08,Webcam,3,672,Novi Sad,2016
+2024-05-10,Webcam,1,366,Novi Sad,366
+2024-08-21,Keyboard,5,295,Kragujevac,1475
+2024-12-09,SSD Drive,4,1093,Belgrade,4372
+2024-05-07,USB Cable,5,416,Belgrade,2080
+2024-03-07,SSD Drive,1,1854,Kragujevac,1854
+2024-01-16,Mouse,4,569,Novi Sad,2276
+2024-01-04,Laptop,2,449,Subotica,898
+2024-01-13,USB Cable,4,929,Subotica,3716
+2024-12-18,Headphones,1,719,Novi Sad,719
+2024-03-19,Mouse,1,1014,Novi Sad,1014
+2024-02-23,Laptop,3,469,Belgrade,1407
+2024-09-05,Laptop,4,198,Nis,792
+2024-08-30,Keyboard,1,1291,Novi Sad,1291
+2024-04-27,Keyboard,3,1396,Belgrade,4188
+2024-04-16,Keyboard,1,1813,Subotica,1813
+2024-07-21,Keyboard,2,1737,Kragujevac,3474
+2024-04-27,Laptop,3,1572,Kragujevac,4716
+2024-02-28,Headphones,3,1038,Nis,3114
+2024-02-26,Keyboard,3,1126,Nis,3378
+2024-04-20,USB Cable,3,1459,Belgrade,4377
+2024-07-13,SSD Drive,1,1117,Kragujevac,1117
+2024-06-07,USB Cable,4,221,Belgrade,884
+2024-08-27,Keyboard,4,1868,Belgrade,7472
+2024-01-14,Monitor,4,771,Novi Sad,3084
+2024-12-30,Laptop,5,1423,Belgrade,7115
+2024-12-11,Webcam,5,1874,Subotica,9370
+2024-07-16,Keyboard,4,1440,Kragujevac,5760
+2024-08-19,Webcam,4,906,Kragujevac,3624
+2024-01-05,Keyboard,2,559,Belgrade,1118
+2024-05-28,Mouse,5,194,Belgrade,970
+2024-01-17,Laptop,2,1165,Kragujevac,2330
+2024-03-02,Keyboard,5,1170,Belgrade,5850
+2024-06-13,Webcam,1,458,Subotica,458
+2024-06-30,Keyboard,5,280,Kragujevac,1400
+2024-04-07,Monitor,1,179,Subotica,179
+2024-12-15,Keyboard,3,546,Kragujevac,1638
+2024-07-20,Monitor,2,1523,Kragujevac,3046
+2024-12-03,Headphones,3,314,Subotica,942
+2024-01-19,USB Cable,4,669,Kragujevac,2676
+2024-03-18,Headphones,5,1916,Belgrade,9580
+2024-12-26,Keyboard,1,838,Subotica,838
+2024-02-22,SSD Drive,1,1334,Belgrade,1334
+2024-09-13,Keyboard,5,1618,Subotica,8090
+2024-09-26,Headphones,2,674,Novi Sad,1348
+2024-07-12,Monitor,5,1447,Kragujevac,7235
+2024-10-07,USB Cable,4,1298,Nis,5192
+2024-08-23,Monitor,3,787,Subotica,2361
+2024-07-17,USB Cable,5,1265,Subotica,6325
+2024-09-26,Laptop,1,989,Subotica,989
+2024-09-06,Monitor,5,282,Subotica,1410
+2024-11-17,SSD Drive,2,613,Kragujevac,1226
+2024-12-05,Laptop,5,1889,Nis,9445
+2024-03-26,Mouse,3,999,Nis,2997
+2024-06-07,USB Cable,5,191,Nis,955
+2024-08-14,Webcam,4,1483,Nis,5932
+2024-09-02,Mouse,5,168,Belgrade,840
+2024-02-15,Mouse,2,899,Nis,1798
+2024-09-18,Keyboard,5,661,Novi Sad,3305
+2024-05-11,Keyboard,3,1643,Kragujevac,4929
+2024-11-06,Webcam,2,1550,Novi Sad,3100
+2024-11-15,Monitor,3,1726,Nis,5178
+2024-05-11,Mouse,5,1782,Nis,8910
+2024-01-04,Laptop,5,1363,Belgrade,6815
+2024-01-23,Keyboard,1,1382,Nis,1382
+2024-10-18,USB Cable,5,1711,Kragujevac,8555
+2024-08-15,Headphones,3,1809,Subotica,5427
+2024-02-10,SSD Drive,4,286,Nis,1144
+2024-03-31,Laptop,4,97,Belgrade,388
+2024-05-24,Monitor,1,1487,Subotica,1487
+2024-05-23,Headphones,5,536,Nis,2680
+2024-03-29,Laptop,1,437,Kragujevac,437
+2024-11-01,Laptop,5,1643,Kragujevac,8215
+2024-10-22,Keyboard,4,193,Kragujevac,772
+2024-08-06,USB Cable,4,1892,Novi Sad,7568
+2024-11-09,Headphones,2,1262,Belgrade,2524
+2024-03-26,Mouse,1,311,Subotica,311
+2024-08-11,Mouse,3,384,Belgrade,1152
+2024-07-27,Monitor,4,1684,Nis,6736
+2024-10-10,Monitor,2,358,Novi Sad,716
+2024-04-23,Monitor,5,339,Subotica,1695
+2024-06-10,Laptop,2,647,Belgrade,1294
+2024-10-18,Mouse,1,190,Novi Sad,190
+2024-01-05,USB Cable,3,352,Subotica,1056
+2024-04-21,SSD Drive,1,568,Nis,568
+2024-11-27,Webcam,5,1507,Belgrade,7535
+2024-06-24,SSD Drive,5,921,Nis,4605
+2024-06-04,Mouse,3,299,Novi Sad,897
+2024-11-26,Keyboard,5,1099,Subotica,5495
+2024-10-25,SSD Drive,2,1394,Nis,2788
+2024-06-07,Keyboard,1,768,Nis,768
+2024-01-26,Mouse,3,1716,Kragujevac,5148
+2024-11-27,USB Cable,4,327,Nis,1308
+2024-02-15,USB Cable,5,1352,Kragujevac,6760
+2024-03-09,Headphones,3,1697,Subotica,5091
+2024-02-21,Keyboard,1,914,Novi Sad,914
+2024-11-03,SSD Drive,5,1473,Belgrade,7365
+2024-09-01,SSD Drive,5,1841,Nis,9205
+2024-06-11,Webcam,4,95,Subotica,380
+2024-01-28,Headphones,5,763,Novi Sad,3815
+2024-04-09,Monitor,3,1274,Kragujevac,3822
+2024-02-14,Laptop,4,698,Belgrade,2792
+2024-10-19,SSD Drive,1,1428,Novi Sad,1428
+2024-01-13,SSD Drive,2,1380,Novi Sad,2760
+2024-02-04,Keyboard,4,1887,Kragujevac,7548
+2024-05-04,SSD Drive,1,321,Nis,321
+2024-04-09,Monitor,5,1263,Subotica,6315
+2024-01-07,Mouse,5,879,Kragujevac,4395
+2024-01-28,Monitor,2,205,Nis,410
+2024-11-04,Headphones,2,1454,Subotica,2908
+2024-02-07,USB Cable,3,1752,Subotica,5256
+2024-07-29,Webcam,4,1537,Belgrade,6148
+2024-06-13,Headphones,4,698,Nis,2792
+2024-06-26,Mouse,3,930,Belgrade,2790
+2024-01-21,Monitor,1,1557,Belgrade,1557
+2024-01-10,SSD Drive,5,1470,Subotica,7350
+2024-05-18,SSD Drive,2,436,Nis,872
+2024-04-02,SSD Drive,3,589,Belgrade,1767
+2024-10-12,Webcam,3,1287,Belgrade,3861
+2024-08-16,Webcam,5,1061,Subotica,5305
+2024-08-29,Mouse,2,815,Novi Sad,1630
+2024-05-08,Monitor,4,1938,Kragujevac,7752
+2024-03-29,USB Cable,2,1334,Belgrade,2668
+2024-12-16,USB Cable,3,752,Kragujevac,2256
+2024-02-17,Monitor,4,543,Belgrade,2172
+2024-10-04,Headphones,5,1773,Kragujevac,8865
+2024-03-13,SSD Drive,1,1074,Belgrade,1074
+2024-06-11,SSD Drive,3,636,Belgrade,1908
+2024-03-27,Mouse,1,849,Belgrade,849
+2024-06-01,Headphones,5,1662,Novi Sad,8310
+2024-09-29,USB Cable,1,331,Belgrade,331
+2024-02-06,Mouse,2,342,Nis,684
+2024-02-14,USB Cable,4,1884,Nis,7536
+2024-11-22,Monitor,4,612,Nis,2448
+2024-10-16,USB Cable,4,1446,Nis,5784
+2024-07-26,Mouse,1,1322,Nis,1322
+2024-09-04,Monitor,3,674,Subotica,2022
+2024-11-27,Mouse,3,1888,Novi Sad,5664
+2024-05-10,Laptop,3,445,Belgrade,1335
+2024-09-18,SSD Drive,4,1425,Kragujevac,5700
+2024-11-28,Webcam,4,638,Belgrade,2552
+2024-07-13,Laptop,3,1223,Nis,3669
+2024-10-09,Webcam,2,994,Subotica,1988
+2024-01-30,Laptop,5,183,Subotica,915
+2024-12-09,USB Cable,5,966,Subotica,4830
+2024-09-22,Headphones,4,1235,Kragujevac,4940
+2024-02-29,SSD Drive,5,1798,Subotica,8990
+2024-07-04,Monitor,3,172,Belgrade,516
+2024-01-11,Headphones,4,1425,Novi Sad,5700
+2024-10-15,Mouse,5,615,Subotica,3075
+2024-03-17,Keyboard,3,1010,Nis,3030
+2024-03-31,Laptop,4,1519,Subotica,6076
+2024-08-25,SSD Drive,3,405,Belgrade,1215
+2024-12-27,Mouse,2,1841,Subotica,3682
+2024-03-16,Keyboard,3,1520,Nis,4560
+2024-01-01,SSD Drive,2,166,Subotica,332
+2024-11-13,USB Cable,1,1619,Kragujevac,1619
+2024-06-11,Laptop,4,1880,Kragujevac,7520
+2024-01-11,Headphones,4,806,Kragujevac,3224
+2024-02-19,Laptop,4,1792,Belgrade,7168
+2024-07-04,Webcam,3,1309,Novi Sad,3927
+2024-09-20,USB Cable,3,1531,Novi Sad,4593
+2024-04-16,USB Cable,4,1519,Subotica,6076
+2024-07-21,Keyboard,4,679,Subotica,2716
+2024-12-21,Laptop,4,1759,Novi Sad,7036
+2024-05-30,Laptop,5,1273,Nis,6365
+2024-06-30,Laptop,4,1567,Novi Sad,6268
+2024-04-25,Webcam,3,128,Belgrade,384
+2024-12-08,SSD Drive,4,1707,Nis,6828
+2024-03-05,Keyboard,5,380,Subotica,1900
+2024-02-11,Webcam,2,1972,Subotica,3944
+2024-04-19,Webcam,1,1414,Belgrade,1414
+2024-01-04,Keyboard,1,1894,Nis,1894
+2024-01-10,Monitor,1,175,Nis,175
+2024-11-10,USB Cable,2,1452,Belgrade,2904
+2024-02-19,Keyboard,3,1857,Kragujevac,5571
+2024-06-16,Mouse,4,740,Novi Sad,2960
+2024-02-20,Laptop,2,1670,Subotica,3340
+2024-08-14,Monitor,1,379,Subotica,379
+2024-03-18,Mouse,3,1009,Kragujevac,3027
+2024-02-16,SSD Drive,4,1844,Kragujevac,7376
+2024-08-21,USB Cable,1,343,Kragujevac,343
+2024-06-05,Laptop,1,1412,Kragujevac,1412
+2024-06-12,Mouse,1,581,Novi Sad,581
+2024-07-04,SSD Drive,1,1808,Belgrade,1808
+2024-04-27,Monitor,3,233,Kragujevac,699
+2024-12-28,Headphones,5,1528,Novi Sad,7640
+2024-01-03,Laptop,3,977,Kragujevac,2931
+2024-12-09,SSD Drive,5,1682,Novi Sad,8410
+2024-07-28,Monitor,2,1810,Nis,3620
+2024-06-01,Mouse,2,525,Nis,1050
+2024-10-03,SSD Drive,4,1417,Kragujevac,5668
+2024-01-29,Headphones,2,1921,Novi Sad,3842
+2024-03-28,Monitor,2,1611,Nis,3222
+2024-11-13,SSD Drive,5,207,Novi Sad,1035
+2024-03-27,Webcam,5,1681,Belgrade,8405
+2024-07-10,Webcam,4,304,Nis,1216
+2024-12-05,Laptop,1,148,Belgrade,148
+2024-01-07,Headphones,3,1355,Belgrade,4065
+2024-06-10,Webcam,4,163,Nis,652
+2024-06-11,Monitor,4,1349,Nis,5396
+2024-04-23,Mouse,3,1327,Nis,3981
+2024-11-25,SSD Drive,4,1008,Belgrade,4032
+2024-09-26,Headphones,3,723,Novi Sad,2169
+2024-03-24,Monitor,4,1096,Nis,4384
+2024-12-02,Laptop,4,1002,Belgrade,4008
+2024-02-15,Headphones,1,1302,Novi Sad,1302
+2024-09-22,Mouse,3,831,Nis,2493
+2024-04-29,Monitor,1,784,Novi Sad,784
+2024-06-10,Mouse,1,1094,Nis,1094
+2024-07-08,Keyboard,1,1725,Belgrade,1725
+2024-12-25,Webcam,2,1727,Novi Sad,3454
+2024-02-14,Headphones,1,1253,Novi Sad,1253
+2024-08-22,Headphones,2,1250,Subotica,2500
+2024-12-07,SSD Drive,3,895,Belgrade,2685
+2024-08-04,Laptop,3,444,Novi Sad,1332
+2024-11-30,USB Cable,4,1602,Nis,6408
+2024-02-11,USB Cable,5,1625,Kragujevac,8125
+2024-11-14,Mouse,5,1709,Belgrade,8545
+2024-01-29,Headphones,2,340,Kragujevac,680
+2024-10-30,Headphones,4,1909,Belgrade,7636
+2024-07-21,SSD Drive,3,655,Kragujevac,1965
+2024-01-15,SSD Drive,3,1727,Nis,5181
+2024-06-18,Headphones,1,742,Belgrade,742
+2024-07-15,Monitor,3,129,Subotica,387
+2024-07-29,Headphones,4,677,Subotica,2708
+2024-07-09,Monitor,2,1966,Novi Sad,3932
+2024-04-17,SSD Drive,5,321,Subotica,1605
+2024-10-16,USB Cable,1,329,Subotica,329
+2024-01-26,Monitor,5,180,Nis,900
+2024-12-27,Laptop,4,1005,Belgrade,4020
+2024-03-31,Webcam,1,159,Novi Sad,159
+2024-10-16,SSD Drive,2,579,Nis,1158
+2024-05-14,SSD Drive,4,1638,Belgrade,6552
+2024-12-16,Mouse,1,855,Novi Sad,855
+2024-05-29,Monitor,3,482,Kragujevac,1446
+2024-05-06,Laptop,3,1081,Nis,3243
+2024-02-10,SSD Drive,5,1739,Novi Sad,8695
+2024-01-04,Mouse,1,587,Belgrade,587
+2024-07-18,USB Cable,5,544,Belgrade,2720
+2024-06-20,SSD Drive,4,1994,Belgrade,7976
+2024-10-14,USB Cable,3,69,Subotica,207
+2024-10-20,Headphones,1,143,Belgrade,143
+2024-09-28,Keyboard,5,1123,Kragujevac,5615
+2024-03-17,Webcam,2,368,Subotica,736
+2024-05-30,SSD Drive,3,55,Novi Sad,165
+2024-09-29,Webcam,5,1692,Novi Sad,8460
+2024-02-10,Headphones,3,772,Nis,2316
+2024-02-05,Keyboard,2,208,Nis,416
+2024-12-09,Keyboard,4,1652,Kragujevac,6608
+2024-05-21,SSD Drive,4,1645,Belgrade,6580
+2024-02-07,Mouse,3,1529,Nis,4587
+2024-12-18,Webcam,2,1980,Belgrade,3960
+2024-09-17,Monitor,4,1108,Subotica,4432
+2024-01-02,Mouse,4,890,Subotica,3560
+2024-05-23,USB Cable,1,1507,Kragujevac,1507
+2024-10-28,Headphones,5,87,Belgrade,435
+2024-08-15,SSD Drive,4,581,Belgrade,2324
+2024-03-21,Laptop,4,158,Nis,632
+2024-10-26,Mouse,2,1324,Subotica,2648
+2024-09-29,Keyboard,2,441,Belgrade,882
+2024-04-04,Headphones,3,1782,Belgrade,5346
+2024-03-21,Mouse,2,1709,Kragujevac,3418
+2024-02-04,Mouse,5,1185,Belgrade,5925
+2024-01-22,Headphones,4,967,Kragujevac,3868
+2024-06-19,Mouse,1,1694,Belgrade,1694
+2024-10-28,USB Cable,5,523,Belgrade,2615
+2024-11-19,Monitor,4,1724,Subotica,6896
+2024-10-17,SSD Drive,1,882,Novi Sad,882
+2024-05-06,Monitor,4,1052,Subotica,4208
+2024-08-19,Webcam,5,1522,Kragujevac,7610
+2024-03-03,Keyboard,2,1740,Novi Sad,3480
+2024-03-27,Mouse,4,1235,Novi Sad,4940
+2024-04-08,Mouse,3,1605,Nis,4815
+2024-01-10,Keyboard,3,643,Novi Sad,1929
+2024-11-03,Mouse,1,858,Novi Sad,858
+2024-04-17,Webcam,1,1797,Belgrade,1797
+2024-04-25,Headphones,1,900,Novi Sad,900
+2024-07-05,Monitor,3,1091,Subotica,3273
+2024-02-19,Laptop,5,1447,Belgrade,7235
+2024-07-12,Mouse,4,530,Belgrade,2120
+2024-07-01,Headphones,1,331,Nis,331
+2024-08-25,SSD Drive,4,851,Belgrade,3404
+2024-01-19,SSD Drive,4,1193,Kragujevac,4772
+2024-03-07,Headphones,2,1555,Belgrade,3110
+2024-08-24,Laptop,2,1192,Subotica,2384
+2024-11-03,Keyboard,5,1209,Kragujevac,6045
+2024-07-29,USB Cable,5,1049,Belgrade,5245
+2024-12-09,Mouse,2,1839,Subotica,3678
+2024-04-11,SSD Drive,3,231,Novi Sad,693
+2024-03-16,USB Cable,5,334,Subotica,1670
+2024-12-01,Headphones,3,1049,Novi Sad,3147
+2024-01-26,Headphones,4,954,Novi Sad,3816
+2024-12-01,SSD Drive,3,1136,Belgrade,3408
+2024-05-02,Keyboard,5,495,Nis,2475
+2024-10-14,Monitor,3,330,Belgrade,990
+2024-01-31,Mouse,5,992,Nis,4960
+2024-04-29,Webcam,5,1186,Belgrade,5930
+2024-08-02,Headphones,5,1399,Kragujevac,6995
+2024-12-21,Laptop,4,1320,Subotica,5280
+2024-10-09,SSD Drive,1,942,Kragujevac,942
+2024-08-09,USB Cable,1,92,Kragujevac,92
+2024-01-31,SSD Drive,5,1686,Novi Sad,8430
+2024-05-23,SSD Drive,4,1465,Novi Sad,5860
+2024-01-12,USB Cable,4,88,Novi Sad,352
+2024-04-02,Keyboard,3,981,Kragujevac,2943
+2024-01-24,Headphones,3,1116,Nis,3348
+2024-08-29,Laptop,3,644,Subotica,1932
+2024-11-07,Monitor,1,1933,Novi Sad,1933
+2024-10-26,Mouse,3,1747,Subotica,5241
+2024-03-08,Mouse,2,1938,Belgrade,3876
+2024-07-19,Laptop,1,70,Kragujevac,70
+2024-03-13,USB Cable,4,322,Kragujevac,1288
+2024-08-04,Keyboard,2,642,Novi Sad,1284
+2024-03-27,Laptop,4,794,Belgrade,3176
+2024-12-20,Mouse,1,346,Kragujevac,346
+2024-08-21,Mouse,2,1743,Subotica,3486
+2024-07-29,Webcam,5,457,Kragujevac,2285
+2024-12-08,Webcam,2,887,Subotica,1774
+2024-04-13,Mouse,3,533,Novi Sad,1599
+2024-10-28,Keyboard,4,660,Novi Sad,2640
+2024-05-17,Laptop,3,448,Belgrade,1344
+2024-09-30,SSD Drive,1,397,Novi Sad,397
+2024-01-16,Monitor,5,827,Belgrade,4135
+2024-02-26,Webcam,5,1101,Nis,5505
+2024-04-30,USB Cable,1,1652,Nis,1652
+2024-10-18,Webcam,4,1544,Nis,6176
+2024-08-23,Headphones,5,1586,Kragujevac,7930
+2024-04-06,Monitor,2,581,Novi Sad,1162
+2024-04-21,USB Cable,2,1046,Subotica,2092
+2024-10-22,Monitor,3,1227,Kragujevac,3681
+2024-04-02,Mouse,3,1035,Novi Sad,3105
+2024-10-24,SSD Drive,1,649,Belgrade,649
+2024-04-06,Headphones,2,629,Belgrade,1258
+2024-10-13,USB Cable,2,565,Belgrade,1130
+2024-12-15,Monitor,3,528,Kragujevac,1584
+2024-10-15,Webcam,1,1895,Subotica,1895
+2024-05-08,Mouse,5,253,Belgrade,1265
+2024-05-12,Webcam,5,1551,Kragujevac,7755
+2024-04-19,Headphones,2,1722,Novi Sad,3444
+2024-08-09,SSD Drive,3,170,Kragujevac,510
+2024-08-30,Laptop,4,1434,Nis,5736
+2024-03-18,Keyboard,3,287,Kragujevac,861
+2024-06-28,SSD Drive,5,127,Novi Sad,635
+2024-03-26,Webcam,5,623,Subotica,3115
+2024-12-17,Monitor,3,1754,Kragujevac,5262
+2024-09-30,USB Cable,1,1377,Belgrade,1377
+2024-12-14,Mouse,2,914,Kragujevac,1828
+2024-08-11,Monitor,4,111,Kragujevac,444
+2024-09-22,Webcam,1,172,Nis,172
+2024-02-02,Keyboard,4,292,Belgrade,1168
+2024-06-19,Mouse,1,148,Novi Sad,148
+2024-09-23,SSD Drive,5,1910,Novi Sad,9550
+2024-05-20,USB Cable,3,724,Nis,2172
+2024-01-21,Monitor,4,685,Belgrade,2740
+2024-09-04,SSD Drive,4,154,Belgrade,616
+2024-09-27,Mouse,1,851,Subotica,851
+2024-05-13,Monitor,5,778,Novi Sad,3890
+2024-08-06,SSD Drive,2,1433,Nis,2866
+2024-11-27,Mouse,5,1069,Nis,5345
+2024-10-25,Keyboard,3,255,Kragujevac,765
+2024-04-19,Laptop,1,916,Novi Sad,916
+2024-01-03,Mouse,1,84,Kragujevac,84
+2024-06-04,SSD Drive,4,1734,Subotica,6936
+2024-02-08,Webcam,3,1548,Subotica,4644
+2024-01-14,USB Cable,1,1347,Kragujevac,1347
+2024-07-30,Webcam,5,1417,Subotica,7085
+2024-08-19,USB Cable,5,1320,Novi Sad,6600
+2024-12-16,Laptop,5,553,Subotica,2765
+2024-07-18,USB Cable,3,229,Belgrade,687
+2024-06-10,Headphones,3,217,Novi Sad,651
+2024-01-24,Mouse,3,64,Kragujevac,192
+2024-02-07,SSD Drive,4,879,Kragujevac,3516
+2024-12-26,Monitor,5,1761,Subotica,8805
+2024-02-06,Keyboard,3,969,Subotica,2907
+2024-12-09,Headphones,2,476,Belgrade,952
+2024-09-24,Headphones,5,882,Nis,4410
+2024-06-14,Headphones,1,165,Nis,165
+2024-10-03,Laptop,2,1901,Subotica,3802
+2024-04-16,Monitor,4,392,Subotica,1568
+2024-03-16,Monitor,1,1506,Belgrade,1506
+2024-12-05,SSD Drive,2,739,Belgrade,1478
+2024-10-20,Mouse,4,581,Kragujevac,2324
+2024-02-05,SSD Drive,5,1582,Subotica,7910
+2024-06-15,Laptop,4,469,Subotica,1876
+2024-10-20,Monitor,4,50,Novi Sad,200
+2024-09-11,Webcam,2,358,Nis,716
+2024-02-09,Monitor,5,333,Nis,1665
+2024-01-29,Headphones,2,917,Subotica,1834
+2024-03-09,Keyboard,2,920,Belgrade,1840
+2024-04-16,SSD Drive,3,304,Belgrade,912
+2024-01-13,Mouse,5,1742,Nis,8710
+2024-12-03,USB Cable,5,1088,Nis,5440
+2024-07-25,Keyboard,4,885,Belgrade,3540
+2024-08-18,USB Cable,2,751,Nis,1502
+2024-02-08,Monitor,2,175,Novi Sad,350
+2024-08-26,USB Cable,4,681,Nis,2724
+2024-04-24,USB Cable,1,79,Subotica,79
+2024-10-30,USB Cable,3,907,Kragujevac,2721
+2024-05-05,Keyboard,4,1111,Subotica,4444
+2024-09-04,Monitor,4,1946,Kragujevac,7784
+2024-06-28,USB Cable,1,1248,Novi Sad,1248
+2024-05-07,USB Cable,4,469,Belgrade,1876
+2024-11-28,Keyboard,2,1376,Kragujevac,2752
+2024-07-13,SSD Drive,3,1144,Kragujevac,3432
+2024-03-05,SSD Drive,5,1678,Subotica,8390
+2024-10-24,SSD Drive,3,1637,Belgrade,4911
+2024-04-20,SSD Drive,2,1476,Belgrade,2952
+2024-06-12,Webcam,3,354,Kragujevac,1062
+2024-10-15,USB Cable,4,1301,Nis,5204
+2024-11-14,Laptop,4,1497,Belgrade,5988
+2024-05-03,SSD Drive,1,615,Belgrade,615
+2024-01-06,Mouse,5,387,Nis,1935
+2024-01-05,Headphones,3,855,Novi Sad,2565
+2024-04-19,USB Cable,5,1950,Subotica,9750
+2024-08-27,Keyboard,1,1248,Belgrade,1248
+2024-02-18,Mouse,4,246,Nis,984
+2024-09-02,Keyboard,4,924,Kragujevac,3696
+2024-09-06,SSD Drive,3,641,Novi Sad,1923
+2024-09-11,SSD Drive,1,1912,Subotica,1912
+2024-04-26,Mouse,2,271,Novi Sad,542
+2024-09-26,Webcam,5,1790,Nis,8950
+2024-08-12,Webcam,2,779,Nis,1558
+2024-11-22,Monitor,3,1692,Nis,5076
+2024-04-22,Webcam,2,1400,Novi Sad,2800
+2024-07-16,Headphones,4,115,Subotica,460
+2024-06-27,SSD Drive,2,1731,Novi Sad,3462
+2024-10-29,Keyboard,5,733,Nis,3665
+2024-02-26,USB Cable,5,1747,Subotica,8735
+2024-03-14,Laptop,5,869,Subotica,4345
+2024-04-27,Mouse,1,771,Subotica,771
+2024-05-23,Laptop,1,1136,Belgrade,1136
+2024-05-02,SSD Drive,5,937,Novi Sad,4685
+2024-11-10,Keyboard,1,1172,Nis,1172
+2024-07-20,Mouse,3,941,Belgrade,2823
+2024-07-30,Headphones,2,777,Subotica,1554
+2024-09-09,Mouse,1,1245,Belgrade,1245
+2024-06-04,Headphones,4,1817,Subotica,7268
+2024-10-09,SSD Drive,4,198,Nis,792
+2024-09-08,USB Cable,2,466,Belgrade,932
+2024-11-11,Webcam,3,236,Kragujevac,708
+2024-05-07,Mouse,4,132,Belgrade,528
+2024-07-11,USB Cable,2,1177,Belgrade,2354
+2024-06-01,Laptop,3,1616,Novi Sad,4848
+2024-12-12,Webcam,4,1393,Belgrade,5572
+2024-12-05,Mouse,1,1819,Kragujevac,1819
+2024-02-09,Monitor,4,761,Kragujevac,3044
+2024-09-24,Keyboard,5,1907,Novi Sad,9535
+2024-02-02,Webcam,3,773,Kragujevac,2319

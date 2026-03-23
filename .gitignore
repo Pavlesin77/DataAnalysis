@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+*.iml
+
+# Reports and outputs
+reports/
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+
+# Logs
+app.log
